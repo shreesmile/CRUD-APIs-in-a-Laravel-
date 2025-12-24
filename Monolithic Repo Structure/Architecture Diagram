@@ -1,0 +1,32 @@
+Scraper → Laravel DB → API
+                    ↓
+              Node Script
+         (Google + LLM Update)
+                    ↓
+              Updated Article
+                    ↓
+              React Frontend
+
+
+
+
+                     Architecture Diagram (ASCII is OK)
+
+[BeyondChats Blog]
+        ↓
+[Laravel Scraper]
+        ↓
+[MySQL DB]
+        ↑
+[Node LLM Worker]
+        ↓
+[LLM API]
+        ↓
+[Laravel API]
+        ↓
+[React Frontend]
+
+
+
+
+

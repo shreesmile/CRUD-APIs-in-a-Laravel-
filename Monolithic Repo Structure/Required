@@ -1,0 +1,22 @@
+beyondchats-assignment/
+│
+├── backend-laravel/
+│   ├── app/
+│   ├── database/
+│   ├── routes/
+│   ├── README.md
+│
+├── node-updater/
+│   ├── index.js
+│   ├── services/
+│   ├── package.json
+│   ├── README.md
+│
+├── frontend-react/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   ├── README.md
+│
+├── README.md   <-- MAIN README (IMPORTANT)
+└── architecture-diagram.png
