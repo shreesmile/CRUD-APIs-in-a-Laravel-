@@ -1,16 +1,37 @@
 beyondchats-assignment/
+Laravel/
 │
-├── backend-laravel/
+├── backend/                  
+│   ├── artisan                
 │   ├── app/
-│   ├── database/
 │   ├── routes/
-│   ├── README.md
+│   ├── database/
+│   ├── Laravel/
 │
-├── node-updater/
-│   ├── index.js
-│   ├── services/
+├── backend/                  
+│   ├── artisan                
+│   ├── app/
+│   ├── routes/
+│   ├── database/
+│   ├── vendor/                
+│   ├── composer.json
+│   └── .env
+│
+├── node-scripts/              
+│   ├── Articles.js
+│   ├── googleSearch.js
+│   ├── llm.js
 │   ├── package.json
-│   ├── README.md
+│   └── node_modules//               
+│   ├── composer.json
+│   └── .env
+│
+├── node-scripts/              
+│   ├── Articles.js
+│   ├── googleSearch.js
+│   ├── llm.js
+│   ├── package.json
+│   └── node_modules/
 │
 ├── frontend-react/
 │   ├── src/
